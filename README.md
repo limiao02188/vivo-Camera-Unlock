@@ -4,7 +4,7 @@
 [![LSPosed](https://img.shields.io/badge/LSPosed-Module-4CAF50.svg)](https://github.com/LSPosed/LSPosed)
 [![Version](https://img.shields.io/badge/version-1.2-orange.svg)](CHANGELOG.md)
 
-一个面向 **vivo X300（PD2509 / V2509A，Android 17，相机 16.3.2.42）** 的 **LSPosed 模块**：
+一个面向 **vivo X300（PD2509 / V2509A）vivo X300Pro（PD2502 / V2502A）Android 17，相机 16.3.2.42/16.3.2.42）** 的 **LSPosed 模块**：
 在不修改相机 APK、不刷机的前提下，把若干被固件隐藏或限制的相机功能重新打开。
 
 > ⚠️ 本项目仅供个人学习、研究与自用设备折腾。修改系统相机行为可能带来稳定性、保修或数据风险，请自行评估并备份。
