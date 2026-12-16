@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-An **LSPosed module for the vivo X300 (PD2509 / V2509A），vivo X300Pro（PD2502 / V2502A）, Android 17, Camera 16.3.2.62/16.3.2.42** that re-enables several hidden or restricted camera features without modifying the camera APK. Since v1.2, **HEIF is completely removed/disabled**.
+An **LSPosed module for the vivo X300 (PD2509 / V2509A），vivo X300Pro（PD2502 / V2502A）, Android 17, Camera 16.3.2.62/16.3.2.42** that re-enables several hidden or restricted camera features without modifying the camera APK**.
 
 > For personal study, research and tinkering only. Use at your own risk. Not affiliated with vivo.
 
